@@ -1,0 +1,4 @@
+interface:
+  display_name: "Competitive Agent"
+  short_description: "Research competitors and expose strategic gaps"
+  default_prompt: "Use $analyze-competitors to compare this market and identify product opportunities."

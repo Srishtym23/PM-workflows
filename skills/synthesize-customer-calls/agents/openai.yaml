@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customer Call Synthesis"
+  short_description: "Convert calls into themes, evidence, and actions"
+  default_prompt: "Use $synthesize-customer-calls to synthesize these customer calls into product insights."

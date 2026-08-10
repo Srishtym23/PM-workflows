@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write a PRD"
+  short_description: "Turn product evidence into an actionable PRD"
+  default_prompt: "Use $write-prd to draft a decision-ready PRD from my product context."
